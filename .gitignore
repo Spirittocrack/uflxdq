@@ -1,0 +1,19 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# deps
+node_modules/
+pnpm-lock.yaml
+
+# local test artifacts
+.test-workspace/
+*.log
+.out/
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# python
+__pycache__/
+*.pyc

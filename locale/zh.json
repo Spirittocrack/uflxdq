@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "QQ 机器人",
+    "description": "把 DSH 接到 QQ：指定 QQ 号私聊发指令，让电脑上的 DSH 干活、发文件；权限档位和工具开关都在本页设置。",
+    "detail": "docs/DETAIL.md"
+  }
+}

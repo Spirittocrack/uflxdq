@@ -1,0 +1,6 @@
+﻿name: astrbot_plugin_dsh_bridge
+display_name: DSH 电脑助手桥
+desc: 把本机操作交给 DSH 执行：聊天照常，需要动手时自动转给 DSH，不用前缀。
+version: v0.3.0
+author: Aurora
+repo: "https://github.com/Aurora486/dsh-qqbot"
